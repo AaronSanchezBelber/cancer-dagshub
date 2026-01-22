@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Lenovo/Desktop/krish-udemy/mlops-cancer-2026/mlruns/0/e64a7bf20da042b6bff9bb260664d08d/artifacts
+end_time: 1769104821564
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: e64a7bf20da042b6bff9bb260664d08d
+run_name: abrasive-bug-897
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1769104821439
+status: 4
+tags: []
+user_id: Lenovo
