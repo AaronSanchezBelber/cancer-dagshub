@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/Lenovo/Desktop/krish-udemy/mlops-cancer-2026/mlruns/0/9adff8c7498a4e38aedf5f66b278b736/artifacts
+end_time: 1769175630847
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 9adff8c7498a4e38aedf5f66b278b736
+run_name: likeable-wren-396
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1769175612834
+status: 3
+tags: []
+user_id: Lenovo
